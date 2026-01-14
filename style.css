@@ -1,0 +1,18 @@
+/* Genel Ayarlar */
+body { font-family: sans-serif; transition: background 0.3s, color 0.3s; }
+#header { padding: 10px; }
+.nav-link { text-decoration: none; color: black; margin: 0 10px; padding: 5px; }
+
+/* Aktif Sayfa Vurgulama */
+.active { font-weight: bold; border-bottom: 2px solid navy; color: navy !important; }
+
+/* Tema 2 (Karanlık Tema) */
+.dark-theme { background-color: #2c3e50; color: #ecf0f1; }
+.dark-theme .nav-link { color: #ecf0f1; }
+.dark-theme #header { background-color: #34495e; }
+
+/* Görsel Büyütme Efekti */
+.zoom { transform: scale(1.2); transition: transform 0.3s; z-index: 100; position: relative; }
+
+/* Bilgi Kutusu Stili */
+.info-box { font-size: 0.9em; color: gray; font-style: italic; display: block; margin-top: 5px; }
